@@ -1,4 +1,4 @@
-# Welcome to the FTP_HTTPmiddleware wiki!
+# Welcome to the FTP_HTTPmiddleware wiki
 ## Instusctions
 1. Put these files in your webserver
 2. Configure how the webserver must reach the FTP server and which buffer folders use in `/includes/server_configs.php`
